@@ -1,0 +1,6 @@
+Enable cities to have yeild projects beyond Science and Gold. 
+This mod adds: Food, Culture, Faith.
+A newer alternative to Yield Buildings by Haigen.
+They are a bit randomly placed on the tech tree, but there you go.
+
+https://github.com/jesperottosen/Civ5mod-MoreYieldProjects

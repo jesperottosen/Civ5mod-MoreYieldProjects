@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Deploy" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
+    <ProjectGuid>{912c8f19-e966-459f-a369-f0c365baee4e}</ProjectGuid>
+    <Name>More Yield Projects[ICON_CITIZEN][ICON_CULTURE][ICON_PEACE]</Name>
+    <Guid>43abadf0-49eb-4d94-8a1a-6da00d63eb09</Guid>
+    <ModVersion>1</ModVersion>
+    <Stability>Alpha</Stability>
+    <Teaser>Enable cities to have more yeild projects</Teaser>
+    <Description>Enable cities to have yeild projects beyond [ICON_RESEARCH] Science and [ICON_GOLD] Gold. 
+[NEWLINE]This mod adds: [ICON_CITIZEN] Food, [ICON_CULTURE] Culture, [ICON_PEACE] Faith.
+[NEWLINE]They are a bit randomly placed on the tech tree, but there you go.
+[NEWLINE]A newer alternative to Yield Buildings by Haigen.</Description>
+    <Authors>yepzer</Authors>
+    <SpecialThanks>Haigen</SpecialThanks>
+    <AffectsSavedGames>true</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>true</SupportsSinglePlayer>
+    <SupportsMultiplayer>true</SupportsMultiplayer>
+    <SupportsHotSeat>true</SupportsHotSeat>
+    <SupportsMac>true</SupportsMac>
+    <AssemblyName>More Yield Projects</AssemblyName>
+    <RootNamespace>More Yield Projects</RootNamespace>
+    <ModReferences>
+      <Association>
+        <Type>Mod</Type>
+        <Name>Yield Buildings</Name>
+        <Id>a973bc29-ade7-4609-a756-278183a90ed1</Id>
+        <MinVersion>1</MinVersion>
+        <MaxVersion>999</MaxVersion>
+      </Association>
+    </ModReferences>
+    <ReloadLandmarkSystem>false</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>false</ReloadStrategicViewSystem>
+    <Homepage>http://github.com/jesperottosen/Civ5mod-MoreYieldProjects</Homepage>
+    <ModActions>
+      <Action xmlns="">
+        <Set>OnModActivated</Set>
+        <Type>UpdateDatabase</Type>
+        <FileName>MYP-CIV5Processes.xml</FileName>
+      </Action>
+    </ModActions>
+    <ModDependencies>
+    </ModDependencies>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Default' ">
+    <OutputPath>.</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Package Only' ">
+    <PackageMod>true</PackageMod>
+    <DeployMod>false</DeployMod>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Deploy Only' ">
+    <PackageMod>false</PackageMod>
+    <DeployMod>true</DeployMod>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="MYP-CIV5Processes.xml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>False</ImportIntoVFS>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Firaxis\ModBuddy\Civ5Mod.targets" />
+</Project>
