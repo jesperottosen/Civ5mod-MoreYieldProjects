@@ -1,2 +1,14 @@
 # Civ5mod-MoreYieldProjects
-Civ5 mod - More Yield Projects
+
+
+
+Enable cities to have yield projects beyond Science and Gold. 
+
+This mod adds: Food.
+
+
+
+Not available: Culture, Faith.
+
+A newer alternative to Yield Buildings by Haigen.
+

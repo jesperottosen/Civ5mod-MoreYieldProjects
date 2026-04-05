@@ -3,17 +3,18 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
     <ProjectGuid>{912c8f19-e966-459f-a369-f0c365baee4e}</ProjectGuid>
-    <Name>More Yield Projects[ICON_FOOD][ICON_CULTURE][ICON_RELIGION]</Name>
+    <Name>More Yield Projects[ICON_CITIZEN]</Name>
     <Guid>43abadf0-49eb-4d94-8a1a-6da00d63eb09</Guid>
-    <ModVersion>1</ModVersion>
+    <ModVersion>2</ModVersion>
     <Stability>Alpha</Stability>
-    <Teaser>Enable cities to have more yeild projects</Teaser>
-    <Description>Enable cities to have yeild projects beyond [ICON_RESEARCH] Science and [ICON_GOLD] Gold. 
-[NEWLINE]This mod adds: [ICON_FOOD] Food, [ICON_CULTURE] Culture, [ICON_RELIGION] Faith.
-[NEWLINE]They are a bit randomly placed on the tech tree, but there you go.
+    <Teaser>Cities has more yield projects</Teaser>
+    <Description>Enable cities to have yield projects beyond [ICON_RESEARCH] Science and [ICON_GOLD] Gold. 
+[NEWLINE]This mod adds: [ICON_CITIZEN] Food.
+[NEWLINE]
+[NEWLINE]Not available: [ICON_CULTURE] Culture, [ICON_RELIGION] Faith.
 [NEWLINE]A newer alternative to Yield Buildings by Haigen.</Description>
     <Authors>yepzer</Authors>
-    <SpecialThanks>Haigen</SpecialThanks>
+    <SpecialThanks>Haigen, whoward69</SpecialThanks>
     <AffectsSavedGames>true</AffectsSavedGames>
     <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
     <SupportsSinglePlayer>true</SupportsSinglePlayer>

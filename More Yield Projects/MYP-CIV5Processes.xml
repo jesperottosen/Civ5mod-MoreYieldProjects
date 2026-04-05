@@ -8,7 +8,7 @@
 	</Processes>
 	
 	<Processes>
-		<!-- recreate -->
+		<!-- recreate vanilla -->
 		<Row>
 			<Type>PROCESS_WEALTH</Type>
 			<Description>Wealth</Description>
@@ -38,6 +38,7 @@
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
 			<PortraitIndex>0</PortraitIndex>
 		</Row>
+		<!-- Not available	
 		<Row>
 			<Type>PROCESS_CULTURE</Type>
 			<Description>Culture</Description>
@@ -56,6 +57,7 @@
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
 			<PortraitIndex>2</PortraitIndex>
 		</Row>
+		-->
 	</Processes>
 
 	<Process_ProductionYields>
@@ -74,6 +76,7 @@
 			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>50</Yield>
 		</Row>
+		<!-- not available 
 		<Row>
 			<ProcessType>PROCESS_CULTURE</ProcessType>
 			<YieldType>YIELD_CULTURE</YieldType>
@@ -84,6 +87,7 @@
 			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>50</Yield>
 		</Row>
+		-->
 	</Process_ProductionYields>
 
 	<Process_Flavors>
@@ -92,6 +96,7 @@
 			<FlavorType>FLAVOR_EXPANSION</FlavorType>
 			<Flavor>50</Flavor>
 		</Row>
+		<!-- not available 
 		<Row>
 			<ProcessType>PROCESS_CULTURE</ProcessType>
 			<FlavorType>FLAVOR_CULTURE</FlavorType>
@@ -102,6 +107,7 @@
 			<FlavorType>FLAVOR_RELIGION</FlavorType>
 			<Flavor>50</Flavor>
 		</Row>
+		-->
 	</Process_Flavors>
 	
 </GameData>

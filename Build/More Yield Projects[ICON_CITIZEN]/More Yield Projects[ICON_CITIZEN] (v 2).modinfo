@@ -1,15 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Mod id="43abadf0-49eb-4d94-8a1a-6da00d63eb09" version="1">
+<Mod id="43abadf0-49eb-4d94-8a1a-6da00d63eb09" version="2">
   <Properties>
-    <Name>More Yield Projects [ICON_PRODUCTION]</Name>
+    <Name>More Yield Projects[ICON_CITIZEN]</Name>
     <Stability>Alpha</Stability>
-    <Teaser>Enable cities to have more yeild projects</Teaser>
-    <Description>Enable cities to have yeild projects beyond [ICON_RESEARCH] Science and [ICON_GOLD] Gold. 
-[NEWLINE]This mod adds: [ICON_CITIZEN] Food, [ICON_CULTURE] Culture, [ICON_PEACE] Faith.
-[NEWLINE]They are a bit randomly placed on the tech tree, but there you go.
+    <Teaser>Cities has more yield projects</Teaser>
+    <Description>Enable cities to have yield projects beyond [ICON_RESEARCH] Science and [ICON_GOLD] Gold. 
+[NEWLINE]This mod adds: [ICON_CITIZEN] Food.
+[NEWLINE]
+[NEWLINE]Not available: [ICON_CULTURE] Culture, [ICON_RELIGION] Faith.
 [NEWLINE]A newer alternative to Yield Buildings by Haigen.</Description>
     <Authors>yepzer</Authors>
-    <SpecialThanks>Haigen</SpecialThanks>
+    <SpecialThanks>Haigen, whoward69</SpecialThanks>
     <HideSetupGame>0</HideSetupGame>
     <Homepage>http://github.com/jesperottosen/Civ5mod-MoreYieldProjects</Homepage>
     <AffectsSavedGames>1</AffectsSavedGames>
@@ -23,15 +24,13 @@
     <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
     <ReloadUnitSystem>0</ReloadUnitSystem>
   </Properties>
-  <Dependencies>
-    <Dlc id="6DA07636-4123-4018-B643-6575B4EC336B" minversion="0" maxversion="999" />
-  </Dependencies>
+  <Dependencies />
   <References>
     <Mod id="a973bc29-ade7-4609-a756-278183a90ed1" minversion="1" maxversion="999" title="Yield Buildings" />
   </References>
   <Blocks />
   <Files>
-    <File md5="57010FBAFBF1B9DEE6C6112F6A0EA523" import="0">MYP-CIV5Processes.xml</File>
+    <File md5="724022C27AD558C93066C589C2B03390" import="0">MYP-CIV5Processes.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
