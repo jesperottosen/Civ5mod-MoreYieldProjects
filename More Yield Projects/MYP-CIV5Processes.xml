@@ -12,7 +12,7 @@
 		<Row>
 			<Type>PROCESS_WEALTH</Type>
 			<Description>Wealth</Description>
-			<Help>[COLOR_POSITIVE_TEXT]Wealth[ENDCOLOR] converts 50% of the [ICON_PRODUCTION] Production of this City into [ICON_GOLD] Wealth.</Help>
+			<Help>[COLOR_POSITIVE_TEXT]Wealth[ENDCOLOR] converts 100% of the [ICON_PRODUCTION] Production of this City into [ICON_GOLD] Wealth.</Help>
 			<Strategy>More Wealth folk's</Strategy>
 			<TechPrereq>TECH_CURRENCY</TechPrereq>
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
@@ -21,7 +21,7 @@
 		<Row>
 			<Type>PROCESS_RESEARCH</Type>
 			<Description>Research</Description>
-			<Help>[COLOR_POSITIVE_TEXT]Research[ENDCOLOR] converts 50% of the [ICON_PRODUCTION] Production of this City into [ICON_RESEARCH] Research.</Help>
+			<Help>[COLOR_POSITIVE_TEXT]Research[ENDCOLOR] converts 100% of the [ICON_PRODUCTION] Production of this City into [ICON_RESEARCH] Research.</Help>
 			<Strategy>More Research folk's</Strategy>
 			<TechPrereq>TECH_EDUCATION</TechPrereq>
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
@@ -32,7 +32,7 @@
 		<Row>
 			<Type>PROCESS_FOOD</Type>
 			<Description>Food</Description>
-			<Help>[COLOR_POSITIVE_TEXT]Food[ENDCOLOR] converts 50% of the [ICON_PRODUCTION] Production of this City into [ICON_FOOD] Food.</Help>
+			<Help>[COLOR_POSITIVE_TEXT]Food[ENDCOLOR] converts 100% of the [ICON_PRODUCTION] Production of this City into [ICON_FOOD] Food.</Help>
 			<Strategy>More food folk's</Strategy>
 			<TechPrereq>TECH_POTTERY</TechPrereq>
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
@@ -42,7 +42,7 @@
 		<Row>
 			<Type>PROCESS_CULTURE</Type>
 			<Description>Culture</Description>
-			<Help>[COLOR_POSITIVE_TEXT]Culture[ENDCOLOR] converts 50% of the [ICON_PRODUCTION] Production of this City into [ICON_CULTURE] Culture.</Help>
+			<Help>[COLOR_POSITIVE_TEXT]Culture[ENDCOLOR] converts 100% of the [ICON_PRODUCTION] Production of this City into [ICON_CULTURE] Culture.</Help>
 			<Strategy>More Culture folk's</Strategy>
 			<TechPrereq>TECH_TRAPPING</TechPrereq>
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
@@ -51,7 +51,7 @@
 		<Row>
 			<Type>PROCESS_FAITH</Type>
 			<Description>Faith</Description>
-			<Help>[COLOR_POSITIVE_TEXT]Faith[ENDCOLOR] converts 50% of the [ICON_PRODUCTION] Production of this City into [ICON_RELIGION] Faith.</Help>
+			<Help>[COLOR_POSITIVE_TEXT]Faith[ENDCOLOR] converts 100% of the [ICON_PRODUCTION] Production of this City into [ICON_RELIGION] Faith.</Help>
 			<Strategy>More Faith folk's</Strategy>
 			<TechPrereq>TECH_OPTICS</TechPrereq>
 			<IconAtlas>CITIZEN_ATLAS</IconAtlas>
@@ -63,29 +63,29 @@
 	<Process_ProductionYields>
 		<!-- update -->
 		<Update>
-			<Set Yield="50"/>
+			<Set Yield="100"/>
 			<Where ProcessType="PROCESS_WEALTH"/>
 		</Update>
 		<Update>
-			<Set Yield="50"/>
+			<Set Yield="100"/>
 			<Where ProcessType="PROCESS_RESEARCH"/>
 		</Update>
 		<!-- new -->
 		<Row>
 			<ProcessType>PROCESS_FOOD</ProcessType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>50</Yield>
+			<Yield>100</Yield>
 		</Row>
 		<!-- not available 
 		<Row>
 			<ProcessType>PROCESS_CULTURE</ProcessType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>50</Yield>
+			<Yield>100</Yield>
 		</Row>
 		<Row>
 			<ProcessType>PROCESS_FAITH</ProcessType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>50</Yield>
+			<Yield>100</Yield>
 		</Row>
 		-->
 	</Process_ProductionYields>
